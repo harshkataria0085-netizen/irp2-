@@ -87,3 +87,40 @@ git switch main
 git merge dev
 git push -u origin main
 ```
+## Author
+Harsh Kataria
+URN: 2481090
+
+## Learning Outcomes
+- Understand Git and GitHub.
+- Implement searching algorithms.
+- Practice recursion.
+- Solve array-based problems.
+  ## Time and Space Complexity
+
+| Problem | Time Complexity | Space Complexity |
+|---|---|---|
+| Reverse Words | O(n) | O(n) |
+| Binary Search | O(log n) | O(1) |
+| Digit Sum | O(log n) | O(log n) |
+| Pair Count | O(n) | O(n) |
+## Testing
+All four Python programs have sample input and expected output files in the tests folder.
+
+The programs can be tested using standard input redirection.
+## Project Structure
+
+- problems/: Contains four Python programs.
+- tests/: Contains input and expected output files.
+- README.md: Project documentation.
+- .gitignore: Files ignored by Git.
+## Input and Output
+Each problem has a separate input file and expected output file.
+This helps verify the correctness of the solutions.
+## Algorithms Used
+- String manipulation
+- Binary search
+- Recursion
+- Hash map for pair counting
+## Conclusion
+This assignment helped develop practical knowledge of Python programming, DSA concepts, and Git/GitHub version control.
