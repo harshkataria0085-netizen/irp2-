@@ -122,3 +122,5 @@ This helps verify the correctness of the solutions.
 - Binary search
 - Recursion
 - Hash map for pair counting
+## Conclusion
+This assignment helped develop practical knowledge of Python programming, DSA concepts, and Git/GitHub version control.
