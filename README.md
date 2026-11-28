@@ -108,3 +108,9 @@ URN: 2481090
 All four Python programs have sample input and expected output files in the tests folder.
 
 The programs can be tested using standard input redirection.
+## Project Structure
+
+- problems/: Contains four Python programs.
+- tests/: Contains input and expected output files.
+- README.md: Project documentation.
+- .gitignore: Files ignored by Git.
