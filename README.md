@@ -114,3 +114,6 @@ The programs can be tested using standard input redirection.
 - tests/: Contains input and expected output files.
 - README.md: Project documentation.
 - .gitignore: Files ignored by Git.
+## Input and Output
+Each problem has a separate input file and expected output file.
+This helps verify the correctness of the solutions.
