@@ -117,3 +117,8 @@ The programs can be tested using standard input redirection.
 ## Input and Output
 Each problem has a separate input file and expected output file.
 This helps verify the correctness of the solutions.
+## Algorithms Used
+- String manipulation
+- Binary search
+- Recursion
+- Hash map for pair counting
