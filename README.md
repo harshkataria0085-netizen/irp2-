@@ -104,3 +104,7 @@ URN: 2481090
 | Binary Search | O(log n) | O(1) |
 | Digit Sum | O(log n) | O(log n) |
 | Pair Count | O(n) | O(n) |
+## Testing
+All four Python programs have sample input and expected output files in the tests folder.
+
+The programs can be tested using standard input redirection.
