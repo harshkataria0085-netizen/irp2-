@@ -96,3 +96,11 @@ URN: 2481090
 - Implement searching algorithms.
 - Practice recursion.
 - Solve array-based problems.
+  ## Time and Space Complexity
+
+| Problem | Time Complexity | Space Complexity |
+|---|---|---|
+| Reverse Words | O(n) | O(n) |
+| Binary Search | O(log n) | O(1) |
+| Digit Sum | O(log n) | O(log n) |
+| Pair Count | O(n) | O(n) |
