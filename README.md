@@ -87,3 +87,12 @@ git switch main
 git merge dev
 git push -u origin main
 ```
+## Author
+Harsh Kataria
+URN: 2481090
+
+## Learning Outcomes
+- Understand Git and GitHub.
+- Implement searching algorithms.
+- Practice recursion.
+- Solve array-based problems.
